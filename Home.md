@@ -1,0 +1,1 @@
+![](https://cdn.pensador.com/img/imagens/pe/ns/pensador_frases_para_o_meu_amor_03.jpg?auto_optimize=low&width=655)
